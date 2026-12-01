@@ -3407,7 +3407,7 @@
 			(uuid "61ba0236-6a7c-4345-9c45-f198435d0d71")
 		)
 		(instances
-			(project "dual-converter-buck-module-RevCV1.0"
+			(project "dual-converter-pi-filter-module-V1.0"
 				(path "/618f2173-df84-424d-8a8f-952e6c169093"
 					(reference "H1")
 					(unit 1)
@@ -4900,7 +4900,7 @@
 			(uuid "30ae1c5c-d101-4d46-8117-0873865e3d13")
 		)
 		(instances
-			(project "dual-converter-buck-module-RevCV1.0"
+			(project "dual-converter-pi-filter-module-V1.0"
 				(path "/618f2173-df84-424d-8a8f-952e6c169093"
 					(reference "H3")
 					(unit 1)
@@ -5766,7 +5766,7 @@
 			(uuid "2fcd86b3-9c9a-4e4c-85ba-aa108bb1bbd8")
 		)
 		(instances
-			(project "dual-converter-buck-module-RevCV1.0"
+			(project "dual-converter-pi-filter-module-V1.0"
 				(path "/618f2173-df84-424d-8a8f-952e6c169093"
 					(reference "H2")
 					(unit 1)
@@ -7177,7 +7177,7 @@
 			(uuid "5ae0743f-7f3c-4fd6-b59c-3c30aa5e14cb")
 		)
 		(instances
-			(project "dual-converter-buck-module-RevCV1.0"
+			(project "dual-converter-pi-filter-module-V1.0"
 				(path "/618f2173-df84-424d-8a8f-952e6c169093"
 					(reference "H4")
 					(unit 1)
@@ -7455,7 +7455,7 @@
 			(uuid "677ca795-6b69-4c38-9d21-233c48d3117f")
 		)
 		(instances
-			(project "dual-converter-buck-module-RevCV1.0"
+			(project "dual-converter-pi-filter-module-V1.0"
 				(path "/618f2173-df84-424d-8a8f-952e6c169093"
 					(reference "#PWR05")
 					(unit 1)
@@ -8127,7 +8127,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C878291"
+		(property "LCSC Part #" "C333626"
 			(at 24.13 38.1 0)
 			(effects
 				(font
